@@ -49,7 +49,7 @@ class LoginViewModel(private val authRepository: AuthRepository): ViewModel() {
             state.passwordError = "Password tidak boleh kosong"
             valid = false
         }else state.passwordError = null
-        
+
         mViewState.value = state.copy()
 
         return valid
