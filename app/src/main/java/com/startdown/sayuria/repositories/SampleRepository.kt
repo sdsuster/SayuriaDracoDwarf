@@ -1,4 +1,4 @@
-package com.startdown.sayuria.datastores.repositories
+package com.startdown.sayuria.repositories
 
 import com.startdown.sayuria.datastores.interfaces.ISampleDataStore
 import com.startdown.sayuria.datastores.local.SampleLocalDataStore

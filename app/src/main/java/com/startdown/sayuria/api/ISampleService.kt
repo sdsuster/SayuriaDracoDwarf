@@ -1,4 +1,4 @@
-package com.startdown.sayuria.datastores.api
+package com.startdown.sayuria.api
 
 import com.startdown.sayuria.models.Sample
 import retrofit2.Response

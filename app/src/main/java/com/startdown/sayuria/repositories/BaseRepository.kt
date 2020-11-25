@@ -1,4 +1,4 @@
-package com.startdown.sayuria.datastores.repositories
+package com.startdown.sayuria.repositories
 
 abstract class BaseRepository<DataStore> {
     protected var localDataStore: DataStore? = null

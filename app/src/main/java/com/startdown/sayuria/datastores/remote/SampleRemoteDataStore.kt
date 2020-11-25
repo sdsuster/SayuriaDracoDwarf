@@ -1,6 +1,6 @@
 package com.startdown.sayuria.datastores.remote
 
-import com.startdown.sayuria.datastores.api.ISampleService
+import com.startdown.sayuria.api.ISampleService
 import com.startdown.sayuria.datastores.interfaces.ISampleDataStore
 import com.startdown.sayuria.models.Sample
 

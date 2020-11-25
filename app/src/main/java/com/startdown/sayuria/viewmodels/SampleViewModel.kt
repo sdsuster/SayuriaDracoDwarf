@@ -1,10 +1,10 @@
-package com.startdown.sayuria.datastores.viewmodels
+package com.startdown.sayuria.viewmodels
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.startdown.sayuria.datastores.repositories.SampleRepository
+import com.startdown.sayuria.repositories.SampleRepository
 import com.startdown.sayuria.models.Sample
 import kotlinx.coroutines.launch
 

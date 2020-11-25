@@ -1,9 +1,9 @@
-package com.startdown.sayuria.datastores.factories
+package com.startdown.sayuria.factories
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.startdown.sayuria.datastores.repositories.SampleRepository
-import com.startdown.sayuria.datastores.viewmodels.SampleViewModel
+import com.startdown.sayuria.repositories.SampleRepository
+import com.startdown.sayuria.viewmodels.SampleViewModel
 
 class SampleFactory (
     private val setRepository: SampleRepository

@@ -1,14 +1,14 @@
-package com.startdown.sayuria
+package com.startdown.sayuria.views
 
-import BaseEntity
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
-import com.startdown.sayuria.datastores.factories.SampleFactory
-import com.startdown.sayuria.datastores.repositories.SampleRepository
-import com.startdown.sayuria.datastores.viewmodels.MainViewState
-import com.startdown.sayuria.datastores.viewmodels.SampleViewModel
+import com.startdown.sayuria.R
+import com.startdown.sayuria.factories.SampleFactory
+import com.startdown.sayuria.repositories.SampleRepository
+import com.startdown.sayuria.viewmodels.MainViewState
+import com.startdown.sayuria.viewmodels.SampleViewModel
 import com.startdown.sayuria.models.Sample
 import kotlinx.android.synthetic.main.activity_main.*
 
