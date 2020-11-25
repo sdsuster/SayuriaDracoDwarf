@@ -3,6 +3,7 @@ package com.startdown.sayuria.utils
 import com.google.gson.GsonBuilder
 import com.google.gson.JsonDeserializer
 import com.startdown.sayuria.api.IAuthService
+import com.startdown.sayuria.api.ICategoryService
 import com.startdown.sayuria.api.ISampleService
 import okhttp3.Headers
 import okhttp3.Interceptor
@@ -19,6 +20,7 @@ object RetrofitApp {
 
     val SAMPLE_SERVICE: ISampleService
     val AUTH_SERVICE: IAuthService
+    val CATEGORY_SERVICE: ICategoryService
 
 
     init {
@@ -53,6 +55,8 @@ object RetrofitApp {
 
         SAMPLE_SERVICE = client.create(ISampleService::class.java)
         AUTH_SERVICE = client.create(IAuthService::class.java)
+        CATEGORY_SERVICE = client.create(ICategoryService::class.java)
+
     }
 
 }

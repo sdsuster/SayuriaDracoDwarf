@@ -13,7 +13,6 @@ class AuthRemoteDataStore(private val sampleService: IAuthService): IAuthDataSto
         val response = sampleService.login(AuthRequest(email, password))
         if (response.isSuccessful) return response.body()?.data
 
-        Log.d("DEBUG",response.code().toString())
         val baseResponse = response.body()
         throw ResponseException(baseResponse?.code, baseResponse?.status, baseResponse?.errors)
     }

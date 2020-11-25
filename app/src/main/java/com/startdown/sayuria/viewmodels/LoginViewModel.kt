@@ -62,7 +62,7 @@ data class LoginViewState(
     var loading: Boolean = false,
     var error: ResponseException? = null,
     var data: Auth? = null,
-    var email:String? = "sssss",
+    var email:String? = "",
     var password:String? = "",
     var emailError: String? = null,
     var passwordError: String? = null,

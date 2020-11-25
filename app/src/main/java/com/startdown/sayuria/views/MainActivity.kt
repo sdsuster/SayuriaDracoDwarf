@@ -4,6 +4,9 @@ import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
+import androidx.navigation.findNavController
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
 import com.startdown.sayuria.R
 import com.startdown.sayuria.factories.SampleFactory
 import com.startdown.sayuria.repositories.SampleRepository
@@ -25,8 +28,17 @@ class MainActivity : AppCompatActivity() {
                 .get(SampleViewModel::class.java).apply {
                 viewState.observe(this@MainActivity, Observer(this@MainActivity::handleState))
             }
+
+        initView()
     }
 
+    private fun initView(){
+        val navHostFragment = supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as NavHostFragment
+        val navController = navHostFragment.navController
+
+        botnav.setupWithNavController(navController)
+
+    }
 
     private fun handleState(viewState: MainViewState?) {
         viewState?.let {
@@ -39,7 +51,6 @@ class MainActivity : AppCompatActivity() {
 
     private fun showData(data: MutableList<Sample>) {
         data.first().let {
-            textbox.text = it.name
         }
     }
 

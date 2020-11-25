@@ -34,8 +34,8 @@ class AuthLocalDataStore(var sharedPreference: SharedPreferences): IAuthDataStor
     }
 
     override suspend fun setAuthToken(token: String) {
-//        authToken = token
-//        sharedPreference.edit().putString(AUTH_TOKEN_PREFERENCE_KEY, authToken).apply()
+        authToken = token
+        sharedPreference.edit().putString(AUTH_TOKEN_PREFERENCE_KEY, authToken).apply()
     }
 
     override suspend fun setNotificationToken(token: String) {
