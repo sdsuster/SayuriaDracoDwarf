@@ -1,6 +1,5 @@
 package com.startdown.sayuria.models
 
-import BaseEntity
 import java.util.*
 
 data class Auth(

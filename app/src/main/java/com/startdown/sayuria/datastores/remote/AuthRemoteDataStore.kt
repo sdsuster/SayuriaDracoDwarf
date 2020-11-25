@@ -1,5 +1,6 @@
 package com.startdown.sayuria.datastores.remote
 
+import android.util.Log
 import com.startdown.sayuria.api.IAuthService
 import com.startdown.sayuria.datastores.interfaces.IAuthDataStore
 import com.startdown.sayuria.models.Auth
@@ -12,6 +13,7 @@ class AuthRemoteDataStore(private val sampleService: IAuthService): IAuthDataSto
         val response = sampleService.login(AuthRequest(email, password))
         if (response.isSuccessful) return response.body()?.data
 
+        Log.d("DEBUG",response.code().toString())
         val baseResponse = response.body()
         throw ResponseException(baseResponse?.code, baseResponse?.status, baseResponse?.errors)
     }

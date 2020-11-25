@@ -6,7 +6,7 @@ import com.startdown.sayuria.models.Auth
 
 class AuthLocalDataStore(var sharedPreference: SharedPreferences): IAuthDataStore {
     private val AUTH_TOKEN_PREFERENCE_KEY = "token"
-    private val NOTIFICATION_TOKEN_PREFERENCE_KEY = "token"
+    private val NOTIFICATION_TOKEN_PREFERENCE_KEY = "notif_token"
 
     private var authToken:String? = null
     private var notificationToken:String? = null
@@ -34,8 +34,8 @@ class AuthLocalDataStore(var sharedPreference: SharedPreferences): IAuthDataStor
     }
 
     override suspend fun setAuthToken(token: String) {
-        authToken = token
-        sharedPreference.edit().putString(AUTH_TOKEN_PREFERENCE_KEY, authToken).apply()
+//        authToken = token
+//        sharedPreference.edit().putString(AUTH_TOKEN_PREFERENCE_KEY, authToken).apply()
     }
 
     override suspend fun setNotificationToken(token: String) {

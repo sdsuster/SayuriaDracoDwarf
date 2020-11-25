@@ -1,4 +1,7 @@
+package com.startdown.sayuria.models
+
 import java.util.*
+
 
 open class BaseEntity{
     var id: String? = null
