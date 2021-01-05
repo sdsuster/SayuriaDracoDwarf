@@ -6,7 +6,7 @@
     app:startDestination="@id/sampleFragment2">
     <fragment
         android:id="@+id/sampleFragment2"
-        android:name="com.startdown.sayuria.SampleFragment"
+        android:name="com.startdown.driver.SampleFragment"
         android:label="fragment_sample"
         tools:layout="@layout/fragment_sample" />
 </navigation>

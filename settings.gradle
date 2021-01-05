@@ -1,2 +1,3 @@
-rootProject.name='Sayuria'
+include ':base'
+rootProject.name='Sayuria Driver'
 include ':app'
