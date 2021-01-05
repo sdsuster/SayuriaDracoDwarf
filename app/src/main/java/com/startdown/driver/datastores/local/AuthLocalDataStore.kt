@@ -6,7 +6,7 @@ import com.startdown.driver.datastores.interfaces.IAuthDataStore
 
 class AuthLocalDataStore(var sharedPreference: SharedPreferences): IAuthDataStore {
     private val AUTH_TOKEN_PREFERENCE_KEY = "token"
-    private val NOTIFICATION_TOKEN_PREFERENCE_KEY = "token"
+    private val NOTIFICATION_TOKEN_PREFERENCE_KEY = "notif_token"
 
     private var authToken:String? = null
     private var notificationToken:String? = null

@@ -11,6 +11,8 @@
 
         <item name="colorAccent">@color/colorAccent</item>
         <item name="textInputStyle">@style/AppTheme.EditText</item>
+        <item name="appBarLayoutStyle"> @style/Widget.MaterialComponents.Toolbar.Surface</item>
+        <item name="android:windowBackground">@color/windowBackground</item>
     </style>
 
     <!-- Base application theme. -->
@@ -29,5 +31,11 @@
 
     <style name="AppTheme.Button.Secondary" parent="Widget.MaterialComponents.Button">
         <item name="backgroundTint">@color/colorSecondary</item>
+    </style>
+
+
+    <style name="ProgressDialogAlert" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
     </style>
 </resources>

@@ -2,6 +2,8 @@ package com.startdown.driver.api
 
 class APIConstant {
     companion object{
-        const val AUTH_ENDPOINT = "auth"
+        private const val API = "api"
+        const val AUTH_ENDPOINT = "$API/auth"
+        const val CATEGORY_ENDPOINT = "$API/categories"
     }
 }
