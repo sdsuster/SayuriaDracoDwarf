@@ -13,7 +13,6 @@ import com.startdown.base.utils.ProgressDialogAlert
 import com.startdown.driver.R
 import com.startdown.driver.databinding.ActivityLoginBinding
 import com.startdown.driver.factories.LoginFactory
-import com.startdown.driver.factories.SplashFactory
 import com.startdown.driver.repositories.AuthRepository
 import com.startdown.driver.viewmodels.LoginViewModel
 import com.startdown.driver.viewmodels.LoginViewState
