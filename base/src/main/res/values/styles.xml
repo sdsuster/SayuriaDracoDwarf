@@ -5,13 +5,17 @@
         <!-- Customize your theme here. -->
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
-        <item name="colorPrimaryDark">@color/colorPrimaryVariant</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorSecondary">@color/colorSecondary</item>
         <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
         <item name="appBarLayoutStyle"> @style/Widget.MaterialComponents.Toolbar.Surface</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
 
         <item name="colorAccent">@color/colorAccent</item>
         <item name="textInputStyle">@style/AppTheme.EditText</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerSize">50%</item>
     </style>
 
     <!-- Base application theme. -->
@@ -36,6 +40,8 @@
     <style name="ProgressDialogAlert" parent="Theme.MaterialComponents.Dialog.Alert">
         <item name="android:windowIsTranslucent">true</item>
         <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="WindowTheme" parent="Theme.AppCompat.Dialog">
     </style>
 
     <style name="AppTheme.Button.Text.IconOnly" parent="Widget.MaterialComponents.Button.TextButton">

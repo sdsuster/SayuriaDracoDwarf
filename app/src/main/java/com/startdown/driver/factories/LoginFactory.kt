@@ -2,7 +2,7 @@ package com.startdown.driver.factories
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.startdown.driver.repositories.AuthRepository
+import com.startdown.base.repositories.AuthRepository
 import com.startdown.driver.viewmodels.LoginViewModel
 
 class LoginFactory (

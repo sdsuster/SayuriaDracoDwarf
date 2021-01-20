@@ -4,10 +4,10 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.startdown.base.models.Auth
+import com.google.firebase.messaging.FirebaseMessaging
+import com.startdown.generalnetwork.model.Auth
 import com.startdown.base.utils.Validator
-import com.startdown.base.utils.exceptions.ResponseException
-import com.startdown.driver.repositories.AuthRepository
+import com.startdown.base.repositories.AuthRepository
 import kotlinx.coroutines.launch
 
 class LoginViewModel(private val authRepository: AuthRepository): ViewModel() {
@@ -17,16 +17,25 @@ class LoginViewModel(private val authRepository: AuthRepository): ViewModel() {
 
     val viewState : LiveData<LoginViewState>
         get() = mViewState
-    fun loginAction()=viewModelScope.launch {
+    fun loginAction()=
         try {
-            mViewState.value = mViewState.value?.copy(loading = true)
-            val data = authRepository.login(mViewState.value?.email!!, mViewState.value?.password!!)
-            mViewState.value = mViewState.value?.copy(loading = false, error = null, data = data, email = data?.user?.email)
+            val messagingInstance = FirebaseMessaging.getInstance()
+            messagingInstance.deleteToken().addOnCompleteListener {
+                messagingInstance.token.addOnCompleteListener {
+                    viewModelScope.launch {
+                        if(it.isSuccessful){
+                            mViewState.value = mViewState.value?.copy(loading = true)
+                            val data = authRepository.login(mViewState.value?.email!!, mViewState.value?.password!!, it.result)
+                            mViewState.value = mViewState.value?.copy(loading = false, error = null, data = data, email = data?.user?.email)
+                        }else
+                            throw Exception("Failed to retrieve notification token!")
+                    }
+                }
+            }
         }
-        catch (ex: ResponseException){
+        catch (ex: Exception){
             mViewState.value = mViewState.value?.copy(loading = false, error = ex, data = null)
         }
-    }
 
     fun login(){
         if(validation())
@@ -57,7 +66,7 @@ class LoginViewModel(private val authRepository: AuthRepository): ViewModel() {
 
 data class LoginViewState(
     var loading: Boolean = false,
-    var error: ResponseException? = null,
+    var error: Exception? = null,
     var data: Auth? = null,
     var email:String? = "",
     var password:String? = "",

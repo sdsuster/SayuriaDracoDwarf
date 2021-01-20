@@ -1,7 +1,6 @@
 package com.startdown.driver.models
 
 import com.google.gson.annotations.SerializedName
-import com.startdown.base.models.BaseEntity
 
 data class Sample(
     var name: String,

@@ -1,0 +1,19 @@
+<resources>
+    <string name="orders">Orders</string>
+    <string name="order_total">Order Total</string>
+    <string name="shipping">Shipping</string>
+    <string name="total_price">Total Price</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="step_1">Step 1</string>
+    <string name="grab_orders">Grab Orders</string>
+    <string name="delivery">Delivery</string>
+    <string name="step_2">Step 2</string>
+    <string name="detail_order">Detail Order</string>
+    <string name="arrived">Arrived</string>
+    <string name="order_grabbed">Orders Grabbed</string>
+    <string name="delivered">Delivered</string>
+    <string name="successfully_completed_task">You have successfully completed the order</string>
+    <string name="added_to_your_wallet">Added to your wallet</string>
+
+</resources>

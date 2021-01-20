@@ -4,9 +4,9 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.startdown.base.models.Auth
-import com.startdown.driver.repositories.AuthRepository
-import com.startdown.driver.utils.exceptions.ResponseException
+import com.startdown.generalnetwork.model.Auth
+import com.startdown.generalnetwork.utils.exceptions.ResponseException
+import com.startdown.base.repositories.AuthRepository
 import kotlinx.coroutines.launch
 
 class SplashViewModel(private val authRepository: AuthRepository):ViewModel(){

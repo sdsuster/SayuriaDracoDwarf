@@ -19,4 +19,6 @@
     <string name="save">Save</string>
     <string name="undo">Undo</string>
     <string name="title_login_error">Login Error</string>
+    <string name="order_rates">Order Rates:</string>
+    <string name="accept">Accept(%1$d)</string>
 </resources>

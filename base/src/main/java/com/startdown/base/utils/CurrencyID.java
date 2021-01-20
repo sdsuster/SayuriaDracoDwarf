@@ -15,8 +15,7 @@ public class CurrencyID {
         formatRp.setGroupingSeparator('.');
 
         kursIndonesia.setDecimalFormatSymbols(formatRp);
-
-        return kursIndonesia.format(val);
+        return kursIndonesia.format(val==null?0:val);
     }
     @Deprecated
     public static String formatPoints(Object val){
@@ -28,6 +27,6 @@ public class CurrencyID {
 
         kursIndonesia.setDecimalFormatSymbols(formatRp);
 
-        return kursIndonesia.format(val);
+        return kursIndonesia.format(val==null?0:val);
     }
 }

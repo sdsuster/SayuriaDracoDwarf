@@ -7,4 +7,7 @@
     <color name="colorSecondaryVariant">#FFB74D</color>
     <color name="colorSecondaryDark">#EF6C00</color>
     <color name="colorAccent">#03DAC5</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="deepBlue">#0070FB</color>
+    <color name="deepBlueRipple">#4D0070FB</color>
 </resources>

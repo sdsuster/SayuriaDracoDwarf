@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/order_graph"
+    app:startDestination="@id/currentOrderFragment">
+
+    <fragment
+        android:id="@+id/currentOrderFragment"
+        android:name="com.startdown.order.CurrentOrderFragment"
+        android:label="fragment_current_order"
+        tools:layout="@layout/fragment_current_order" >
+        <action
+            android:id="@+id/action_currentOrderFragment_to_detailTransactionFragment"
+            app:destination="@id/detailTransactionFragment"
+            app:enterAnim="@anim/enter_from_right"
+            app:exitAnim="@anim/exit_to_left"
+            app:popEnterAnim="@anim/enter_from_left"
+            app:popExitAnim="@anim/exit_to_right" />
+        <action
+            android:id="@+id/action_currentOrderFragment_to_orderFinishedFragment"
+            app:destination="@id/orderFinishedFragment"
+            app:enterAnim="@anim/enter_from_right"
+            app:exitAnim="@anim/exit_to_left"
+            app:popEnterAnim="@anim/enter_from_left"
+            app:popExitAnim="@anim/exit_to_right" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailTransactionFragment"
+        android:name="com.startdown.order.DetailTransactionFragment"
+        android:label="fragment_detail_transaction"
+        tools:layout="@layout/fragment_detail_transaction" >
+        <argument
+            android:name="detail_transaction"
+            app:argType="com.startdown.generalnetwork.model.Transaction"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+    <fragment
+        android:id="@+id/orderFinishedFragment"
+        android:name="com.startdown.order.OrderFinishedFragment"
+        android:label="fragment_order_finished"
+        tools:layout="@layout/fragment_order_finished" />
+</navigation>

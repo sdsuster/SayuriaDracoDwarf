@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ShippingMap">
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+    </com.google.android.gms.maps.MapView>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/route"
+        style="@style/AppTheme.Button.Text.IconOnly.Rounded"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_baseline_alt_route_24"
+        android:backgroundTint="@color/cardview_light_background"
+        app:iconTint="@color/deepBlue"
+        android:layout_gravity="bottom|end"
+        app:rippleColor="@color/deepBlueRipple"
+        android:layout_marginEnd="@dimen/mediumDimen"
+        android:layout_marginBottom="@dimen/mediumDimen"/>
+</FrameLayout>
