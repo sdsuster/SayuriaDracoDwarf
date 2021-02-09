@@ -5,6 +5,19 @@
 
     <fragment
         android:id="@+id/fragmentHome"
-        android:name="com.startdown.map.FragmentHome"
+        android:name="com.startdown.driver.views.FragmentHome"
+        android:label="FragmentHome" >
+        <action
+            android:id="@+id/action_fragmentHome_to_fragmentHistory"
+            app:destination="@id/fragmentHistory"
+            app:enterAnim="@anim/enter_from_right"
+            app:exitAnim="@anim/exit_to_left"
+            app:popEnterAnim="@anim/enter_from_left"
+            app:popExitAnim="@anim/exit_to_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentHistory"
+        android:name="com.startdown.order.HistoryFragment"
         android:label="FragmentHome" />
 </navigation>

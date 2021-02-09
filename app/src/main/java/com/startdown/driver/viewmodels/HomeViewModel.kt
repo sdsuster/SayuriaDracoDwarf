@@ -1,4 +1,4 @@
-package com.startdown.map.vm
+package com.startdown.driver.viewmodels
 
 import androidx.lifecycle.*
 import com.startdown.generalnetwork.model.Auth

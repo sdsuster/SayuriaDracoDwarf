@@ -11,6 +11,7 @@ class DriverOrderRepository private constructor(): BaseRepository<IDriverOrderDa
     suspend fun getCurrentOrder() = remoteDataStore?.currentOrder()
     suspend fun setStatus(id: String, status: Transaction.ShippingDetail.Status) = remoteDataStore?.setStatus(id, status)
     suspend fun updateDriverLocation(latLng: LatLng) = remoteDataStore?.updateDriverLocation(latLng)
+    suspend fun getHistory() = remoteDataStore?.getHistory()
 
     companion object{
         val instance by lazy { DriverOrderRepository() }

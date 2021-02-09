@@ -8,4 +8,5 @@ interface IDriverOrderDataStore {
     suspend fun currentOrder(): Transaction?
     suspend fun setStatus(id: String, status: Transaction.ShippingDetail.Status): Transaction?
     suspend fun updateDriverLocation(latLng: LatLng)
+    suspend fun getHistory(): MutableList<Transaction>?
 }

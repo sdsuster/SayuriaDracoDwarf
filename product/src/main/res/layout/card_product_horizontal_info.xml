@@ -30,13 +30,5 @@
             android:layout_marginTop="@dimen/tinyDimen"
             android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
             android:text="Kategori"/>
-        <TextView
-            android:id="@+id/price"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/tinyDimen"
-            android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
-            android:textColor="@color/colorSecondaryDark"
-            android:text="Harga"/>
     </LinearLayout>
 </LinearLayout>

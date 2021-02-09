@@ -5,7 +5,7 @@
     <data>
         <variable
             name="vm"
-            type="com.startdown.map.vm.HomeViewModel" />
+            type="com.startdown.driver.viewmodels.HomeViewModel" />
     </data>
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -116,6 +116,7 @@
                     app:cardElevation="0dp"
                     android:layout_weight="1">
                     <com.google.android.material.button.MaterialButton
+                        android:id="@+id/history"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         app:icon="@drawable/ic_baseline_history_24"

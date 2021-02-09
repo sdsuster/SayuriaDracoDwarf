@@ -18,4 +18,6 @@ interface IDriverOrderAPI {
     suspend fun setStatus(@Path("id") id: String,@Path("status") status: Transaction.ShippingDetail.Status): Response<BaseResponse<Transaction>>?
     @POST(APIConstant.DRIVER_ORDER+"/position")
     suspend fun updateDriverLocation(@Body latLng: LatLng): Response<BaseResponse<Any>>?
+    @GET(APIConstant.DRIVER_ORDER+"/history")
+    suspend fun getHistory(): Response<BaseResponse<MutableList<Transaction>>>?
 }

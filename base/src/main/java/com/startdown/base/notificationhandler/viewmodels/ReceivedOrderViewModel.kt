@@ -47,7 +47,6 @@ class ReceivedOrderViewModel(val orderRepository: DriverOrderRepository): ViewMo
                     if(time<0){
                         cancel()
                     }
-                    Log.d("Notif",time.toString())
                 })
             }
         }

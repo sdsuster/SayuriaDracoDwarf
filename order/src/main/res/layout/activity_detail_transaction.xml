@@ -91,24 +91,6 @@
                         android:padding="@dimen/mediumDimen">
                         <androidx.constraintlayout.widget.ConstraintLayout
                             android:layout_width="match_parent"
-                            android:layout_height="wrap_content">
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
-                                android:text="@string/order_total"
-                                app:layout_constraintStart_toStartOf="parent"
-                                android:singleLine="true"/>
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
-                                android:text="@{com.startdown.base.utils.CurrencyID.format(vm.viewState.data.ordersPrice)}"
-                                app:layout_constraintEnd_toEndOf="parent"
-                                android:singleLine="true"/>
-                        </androidx.constraintlayout.widget.ConstraintLayout>
-                        <androidx.constraintlayout.widget.ConstraintLayout
-                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/smallDimen">
                             <TextView
@@ -123,25 +105,6 @@
                                 android:layout_height="match_parent"
                                 android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
                                 android:text='@{com.startdown.base.utils.CurrencyID.format(vm.viewState.data.shippingPrice) ?? "-"}'
-                                app:layout_constraintEnd_toEndOf="parent"
-                                android:singleLine="true"/>
-                        </androidx.constraintlayout.widget.ConstraintLayout>
-                        <androidx.constraintlayout.widget.ConstraintLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/smallDimen">
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
-                                android:text="@string/total_price"
-                                app:layout_constraintStart_toStartOf="parent"
-                                android:singleLine="true"/>
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle2"
-                                android:text='@{com.startdown.base.utils.CurrencyID.format(vm.viewState.data.totalPrice) ?? "-"}'
                                 app:layout_constraintEnd_toEndOf="parent"
                                 android:singleLine="true"/>
                         </androidx.constraintlayout.widget.ConstraintLayout>

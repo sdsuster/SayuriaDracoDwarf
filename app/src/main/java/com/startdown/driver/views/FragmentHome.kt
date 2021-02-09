@@ -1,43 +1,31 @@
-package com.startdown.map
+package com.startdown.driver.views
 
-import android.Manifest
-import android.annotation.SuppressLint
-import android.content.pm.PackageManager
-import android.graphics.Color
 import android.graphics.drawable.Drawable
-import android.location.Location
-import android.os.Build
 import android.os.Bundle
-import android.text.style.DynamicDrawableSpan
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import androidx.databinding.DataBindingUtil
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
+import androidx.navigation.fragment.findNavController
 import androidx.swiperefreshlayout.widget.CircularProgressDrawable
 import com.bumptech.glide.Glide
 import com.google.android.gms.location.*
 import com.google.android.gms.maps.*
-import com.google.android.gms.maps.model.LatLng
 import com.startdown.driver.repositories.DriverRepository
-import com.startdown.map.databinding.FragmentHomeBinding
-import com.startdown.map.vm.HomeViewFactory
-import com.startdown.map.vm.HomeViewModel
-import com.startdown.map.vm.HomeViewState
+import com.startdown.driver.R
+import com.startdown.driver.databinding.FragmentHomeBinding
+import com.startdown.driver.viewmodels.HomeViewFactory
+import com.startdown.driver.viewmodels.HomeViewModel
+import com.startdown.driver.viewmodels.HomeViewState
 import kotlinx.android.synthetic.main.fragment_home.*
 
 
 class FragmentHome: Fragment(){
-    private val PERMISSIONS_REQUEST_ACCESS_FINE_LOCATION = 2
     private lateinit var fusedLocationClient: FusedLocationProviderClient
-//    private val mLocationRequest: LocationRequest? = null
-//    private val mlocationCallback: LocationCallback? = null
-//    private val builder: LocationSettingsRequest.Builder? = null
     lateinit var vm: HomeViewModel
-//    lateinit var mMap: GoogleMap
     lateinit var binding: FragmentHomeBinding
     lateinit var progressDrawable: CircularProgressDrawable
     val callback = object : Drawable.Callback {
@@ -103,6 +91,10 @@ class FragmentHome: Fragment(){
             setBounds(0, 0, size, size)
         }
 
+        history.setOnClickListener {
+            val navController = findNavController()
+            navController.navigate(R.id.action_fragmentHome_to_fragmentHistory)
+        }
 
     }
 

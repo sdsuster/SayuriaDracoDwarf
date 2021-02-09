@@ -24,7 +24,6 @@ import com.google.android.gms.maps.OnMapReadyCallback
 import com.google.android.gms.maps.model.*
 import com.startdown.generalnetwork.model.Transaction
 import com.startdown.map.vm.ShippingMapViewModel
-import kotlinx.android.synthetic.main.fragment_home.*
 import kotlinx.android.synthetic.main.fragment_shipping_map.*
 
 

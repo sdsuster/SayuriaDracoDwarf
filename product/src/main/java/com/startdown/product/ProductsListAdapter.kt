@@ -66,7 +66,7 @@ class ProductsListAdapter: RecyclerView.Adapter<ProductsListAdapter.ProductViewH
                     originalPrice.paintFlags = Paint.STRIKE_THRU_TEXT_FLAG
 
                     discount.text = itemView.context.getString(R.string.percent_off, product.price?.discount?.value)
-                    price.text = CurrencyID.format(product.price?.final)
+                    price.text = CurrencyID.format(product.price?.finalPrice)
                 }else{
                     originalPrice.visibility = View.GONE
                     discount.visibility = View.GONE

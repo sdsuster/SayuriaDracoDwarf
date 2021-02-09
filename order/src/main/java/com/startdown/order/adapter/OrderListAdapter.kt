@@ -52,7 +52,7 @@ class OrderListAdapter: RecyclerView.Adapter<OrderListAdapter.ViewHolder>() {
             Glide.with(itemView).load(product.images?.get(0)).into(photo)
 
             price.text = itemView.resources.getString(R.string.price_per_unit,
-                CurrencyID.format(product.price?.final), product.stock?.unit)
+                CurrencyID.format(product.price?.finalPrice), product.stock?.unit)
 
         }
     }

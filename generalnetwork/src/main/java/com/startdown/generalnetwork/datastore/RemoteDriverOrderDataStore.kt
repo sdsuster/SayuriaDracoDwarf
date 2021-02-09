@@ -58,4 +58,19 @@ class RemoteDriverOrderDataStore(val orderService: IDriverOrderAPI): IDriverOrde
             )
         }
     }
+
+    override suspend fun getHistory(): MutableList<Transaction>? {
+        val res = orderService.getHistory()
+        if(res != null)
+            return res.body()?.data
+
+        val baseResponse = ErrorBodyPojo.create(res?.errorBody())
+        baseResponse.let{
+            throw ResponseException(
+                it.code,
+                it.status,
+                it.errors
+            )
+        }
+    }
 }

@@ -5,7 +5,7 @@ import java.io.Serializable
 data class Price (
     var original: Float? = 0f,
     var discount: Discount? = null,
-    var final: Float? = 0f,
+    var finalPrice: Float? = 0f,
 ): Serializable {
     data class Discount(
         var value: Float? = 0f,
